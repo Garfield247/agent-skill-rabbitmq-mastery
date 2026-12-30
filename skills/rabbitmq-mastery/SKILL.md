@@ -1,10 +1,7 @@
 ---
 name: rabbitmq-mastery
 description: >-
-  RabbitMQ 生产级高可用架构、消息 100% 可靠性与事件驱动工程规范技能。
-  当任务涉及 RabbitMQ/AMQP 消息生产消费、延迟/死信队列 (DLX)、Confirm/Ack 可靠投递或异步削峰解耦时自动激活。
-  涵盖连接复用与 Channel 隔离模型、消息 100% 零丢失闭环 (Confirm + 3层持久化 + 手动 Ack 铁律)、
-  消费端背压限流 (QoS Prefetch 防打崩)、死信队列 (DLX) 与毒丸死循环防护、消息体标准契约与消费幂等防重。
+  RabbitMQ 高可用连接隔离、零丢失闭环 (Confirm+持久化+手动Ack)、QoS 限流与 DLX 死信幂等规范。当任务涉及 RabbitMQ/AMQP 消息生产消费时自动激活。
 ---
 
 # RabbitMQ 生产级高可靠消息中间件工程规范 (RabbitMQ Mastery Skill)
